@@ -1,0 +1,6 @@
+# Welcome files hold a temporary password; keys are keys.
+*.eml
+*.json
+!package.json
+.env*
+node_modules/
